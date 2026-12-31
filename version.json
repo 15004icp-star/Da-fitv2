@@ -1,7 +1,7 @@
 {
- "codigo": 6,
- "version": "0.4.1",
- "archivo": "bateria-reloj-0.4.1.apk",
- "sha256": "f14c8d3d36667b9f8c373778f7f4b96df5a790c0aefe018b2af5b4484c85654a",
- "cambios": "Corregido el cierre al abrir la app y el widget transparente."
+ "codigo": 7,
+ "version": "0.4.2",
+ "archivo": "bateria-reloj-0.4.2.apk",
+ "sha256": "3dddd61ae421ffe64b4be4f8a7216bba668f89c89bef00a8d8c189d809dc7bfb",
+ "cambios": "El título es el nombre del equipo y se puede cambiar en Ajustes."
 }
