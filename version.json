@@ -1,7 +1,7 @@
 {
- "codigo": 5,
- "version": "0.4.0",
- "archivo": "bateria-reloj-0.4.0.apk",
- "sha256": "a491de15e72f6c4f6af4d88fa3837e8a3ad538e52efb3e9539f7df9ac37038ef",
- "cambios": "Actualización desde Acerca de y descarga de la esfera oficial."
+ "codigo": 6,
+ "version": "0.4.1",
+ "archivo": "bateria-reloj-0.4.1.apk",
+ "sha256": "f14c8d3d36667b9f8c373778f7f4b96df5a790c0aefe018b2af5b4484c85654a",
+ "cambios": "Corregido el cierre al abrir la app y el widget transparente."
 }
