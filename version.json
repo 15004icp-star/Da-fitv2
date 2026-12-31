@@ -1,7 +1,7 @@
 {
- "codigo": 7,
- "version": "0.4.2",
- "archivo": "bateria-reloj-0.4.2.apk",
- "sha256": "3dddd61ae421ffe64b4be4f8a7216bba668f89c89bef00a8d8c189d809dc7bfb",
- "cambios": "El título es el nombre del equipo y se puede cambiar en Ajustes."
+ "codigo": 8,
+ "version": "0.5.0",
+ "archivo": "bateria-reloj-0.5.0.apk",
+ "sha256": "5a9891872757f32aa9c712ba2f0b786045cf994eacd03ec2ea511dbe3f974f1a",
+ "cambios": "Nueva esfera «Prueba», con envío al reloj en tres pasos y vuelta a la de fábrica si algo falla."
 }
