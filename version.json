@@ -1,7 +1,7 @@
 {
- "codigo": 10,
- "version": "0.6.1",
- "archivo": "bateria-reloj-0.6.1.apk",
- "sha256": "dea24d5945373e8d1939badce4c3c67741030d7a6a783234065fcf82d20a2b10",
- "cambios": "La batería consumida queda en gris en el widget y la previsión cuenta hasta el 15 %."
+ "codigo": 11,
+ "version": "0.7.0",
+ "archivo": "bateria-reloj-0.7.0.apk",
+ "sha256": "a82c79256a8fed4a4d75db8ffebdcbb0b2a5b8c07e966b084f041712d4b6bc10",
+ "cambios": "Inicio muestra la esfera que lleva puesta el reloj, con la hora en vivo."
 }
