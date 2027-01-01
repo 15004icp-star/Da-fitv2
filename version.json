@@ -1,7 +1,7 @@
 {
- "codigo": 8,
- "version": "0.5.0",
- "archivo": "bateria-reloj-0.5.0.apk",
- "sha256": "5a9891872757f32aa9c712ba2f0b786045cf994eacd03ec2ea511dbe3f974f1a",
- "cambios": "Nueva esfera «Prueba», con envío al reloj en tres pasos y vuelta a la de fábrica si algo falla."
+ "codigo": 9,
+ "version": "0.6.0",
+ "archivo": "bateria-reloj-0.6.0.apk",
+ "sha256": "60a898ea26e5313a9d36d53353202af21779ba91cc1757983642de00fb491a3b",
+ "cambios": "Cada esfera se envía con un solo botón. Nuevas: Muelle, Cumbre y Cifras."
 }
