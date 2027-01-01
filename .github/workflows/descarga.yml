@@ -1,0 +1,29 @@
+# Crea la descarga con contador (Release) de cada versión publicada en version.json.
+# La app no la usa: sigue leyendo version.json y el APK de la raíz.
+name: Descarga con contador
+on:
+  push:
+    branches: [main]
+    paths: [version.json, .github/workflows/descarga.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: descarga
+jobs:
+  descarga:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crear la descarga
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          V=$(jq -r .version version.json); A=$(jq -r .archivo version.json); H=$(jq -r .sha256 version.json)
+          [[ "$V" =~ ^[0-9]+(\.[0-9]+)+$ && "$A" == "bateria-reloj-$V.apk" ]]
+          echo "$H  $A" | sha256sum -c -
+          if gh release view "v$V" >/dev/null 2>&1; then echo "La $V ya tiene su descarga"; exit 0; fi
+          cp "$A" bateria-reloj.apk
+          { jq -r .cambios version.json; printf '\nSHA-256: `%s`\n' "$H"; } > notas.md
+          gh release create "v$V" bateria-reloj.apk --target "$GITHUB_SHA" --title "Batería reloj $V" --notes-file notas.md --latest
