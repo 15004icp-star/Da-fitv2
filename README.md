@@ -13,7 +13,7 @@ App para Android 8 o posterior, gratuita y en español.
 - **Widget de batería.** Nivel, previsión en días y horas, si está cargando y tiempo desde la última carga.
 - **Batería en detalle.** Cada cuánto cargas el reloj, consumo por día, previsión y últimas cargas.
 - **Avisos.** Batería al 15 %, carga completa y un resumen diario a las 21:00. Puedes elegir cuáles recibir.
-- **Esferas propias.** Cuatro esferas digitales que se envían al reloj desde la app. **Solo en el modelo comprobado**: lee antes el apartado siguiente.
+- **Esferas propias.** Cinco esferas digitales que se envían al reloj desde la app. **Solo en el modelo comprobado**: lee antes el apartado siguiente.
 
 Funciona junto a Da Fit, que debe seguir instalada y conectada. No la sustituye.
 
