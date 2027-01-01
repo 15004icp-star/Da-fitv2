@@ -1,7 +1,7 @@
 {
- "codigo": 9,
- "version": "0.6.0",
- "archivo": "bateria-reloj-0.6.0.apk",
- "sha256": "60a898ea26e5313a9d36d53353202af21779ba91cc1757983642de00fb491a3b",
- "cambios": "Cada esfera se envía con un solo botón. Nuevas: Muelle, Cumbre y Cifras."
+ "codigo": 10,
+ "version": "0.6.1",
+ "archivo": "bateria-reloj-0.6.1.apk",
+ "sha256": "dea24d5945373e8d1939badce4c3c67741030d7a6a783234065fcf82d20a2b10",
+ "cambios": "La batería consumida queda en gris en el widget y la previsión cuenta hasta el 15 %."
 }
