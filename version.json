@@ -1,7 +1,7 @@
 {
- "codigo": 12,
- "version": "0.7.1",
- "archivo": "bateria-reloj-0.7.1.apk",
- "sha256": "e916f72e531858b64847fba42f57006facc3f5ba8446c8df48e2e94f869bcaf2",
- "cambios": "Inicio avisa si la hora de la imagen no es la actual y sigue antes los cambios de esfera. Ajustes: compartir la esfera de Da Fit."
+ "codigo": 13,
+ "version": "0.7.2",
+ "archivo": "bateria-reloj-0.7.2.apk",
+ "sha256": "e7450dc8eb27dc5fa8d772a05e19636ca30e80a03023420ccfbe3dc4bf88ea67",
+ "cambios": "Inicio pone en hora las esferas de Da Fit, también las de agujas."
 }
